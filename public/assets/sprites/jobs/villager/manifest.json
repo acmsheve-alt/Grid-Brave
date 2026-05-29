@@ -1,0 +1,40 @@
+{
+  "jobId": "villager",
+  "sourceFolder": "01-villager",
+  "sourceSize": {
+    "width": 1254,
+    "height": 1254
+  },
+  "columns": 5,
+  "rows": 5,
+  "base": {
+    "file": "base-transparent.png",
+    "rowsMap": {
+      "idle": 0,
+      "run": 1,
+      "attack": 2,
+      "hit": 3,
+      "pose": 4
+    }
+  },
+  "skills": {
+    "file": "skills-transparent.png",
+    "rowsMap": {
+      "skill1": 0,
+      "skill2": 1,
+      "skill3": 2,
+      "skill4": 3,
+      "special": 4
+    }
+  },
+  "effects": {
+    "file": "effects-transparent.png",
+    "rowsMap": {
+      "skill1": 0,
+      "skill2": 1,
+      "skill3": 2,
+      "skill4": 3,
+      "special": 4
+    }
+  }
+}
